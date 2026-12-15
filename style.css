@@ -378,7 +378,7 @@ nav a[aria-current="page"] {
   text-align: center;
 }
 figure.project-media { margin: 14px 0; }
-.project-media img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.project-media img { display: block; width: 90%; height: auto; border-radius: 8px; }
 .project-media figcaption { color: var(--muted); font-size: .85rem; margin-top: 6px; }
 .project-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 12px; }
 .service-entry { padding: 18px 0; border-top: 1px solid var(--line); }
