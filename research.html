@@ -15,8 +15,8 @@
       <a class="brand" href="index.html">Jiyu Kim</a>
       <nav aria-label="Main navigation">
         <a href="index.html">about</a>
-        <a href="research.html">projects</a>
-        <a href="experience.html" aria-current="page">experience</a>
+        <a href="research.html" aria-current="page">projects</a>
+        <a href="experience.html">experience</a>
         <a href="service.html">community</a>
       </nav>
     </div>
@@ -25,52 +25,77 @@
     <div class="page-content">
       <h1>projects</h1>
       <section class="group" aria-labelledby="research-heading" id="research">
-        <h2 id="research-heading">projects</h2>
+        <h2 id="research-heading">research</h2>
         <article class="project" id="dissertation">
-          <div class="category">Undergraduate research<span class="date">Sep 2025–Apr 2026</span></div>
+          <div class="category">Undergraduate research<span class="date">Sep 2025–<br>Apr 2026</span></div>
           <div>
-            <h3>AI disclosure design for synthetic videos</h3>
+            <h3>AI Label Formats and Visual Salience in Synthetic Content on Social Media</h3>
             <p class="meta">UCL Interaction Centre · Supervisor: Prof. Yvonne Rogers</p>
-            <p>What changes when a label communicates the likelihood of AI generation rather than giving a categorical verdict? My dissertation explored how the presentation of uncertainty might influence decisions about sharing synthetic videos.</p>
-            <p class="award">Best BSc Computer Science Final Year Project Award · UCL</p>
+            <p><i>Do ways in which AI labels are presented on social media content affect people' sharing intentions?</i> For my undergraduate research thesis, I fine-tuned a ResNet-18 that predicts AI-generated likelihood of an input video. With the elicited AI-generated likelihood percentage values from the classifier, I designed short-form video interfaces containing percentage-based AI disclosures and compared binary labels, commonly found on social media with percentage-based labels (N=52). The research examines how label format and its complementary visually-salient elements shape viewers' willingness to share misinformation online.</p>
+            <p class="award">🏆 Best BSc Computer Science Final Year Project Award · UCL</p>
             <p class="meta">Manuscript submitted for publication</p>
             <div class="media-placeholder" aria-label="Research figure placeholder">Research image / experimental interface</div>
             <!-- TODO: After confirming publication and anonymity policies, replace the placeholder with a real image and add a caption. Describe the motivation for the two label formats, frame-level approach, and what you learned from the results. -->
+            <dl class="project-details">
+              <dt>Study design</dt>
+              <dd>Pre-survey · 2 x 3 Within-Subjects Experiment (Latin-square counterbalancing) · Post-survey</dd>
+              <dt>Analysis</dt>
+              <dd>Two-way Repeated-measures ANOVA · Thematic analysis · Inductive Coding </dd>
+              <dt>Technologies</dt>
+              <dd>PyTorch · TorchVision · NumPy · scikit-learn · Pillow</dd>
+            </dl>
             <!-- TODO: Only after approval, add your abstract PDF: <a href="assets/dissertation-abstract.pdf" target="_blank" rel="noopener">Abstract (PDF)</a>. -->
           </div>
         </article>
       </section>
       <section class="group" id="projects" aria-labelledby="projects-heading">
-        <h2 id="projects-heading">Selected projects</h2>
+        <h2 id="projects-heading">selected projects</h2>
         <article class="project" id="flowguard">
-          <div class="category">HCI design<span class="date">Mar–Apr 2026</span></div>
+          <div class="category">Interaction Design<span class="date">Mar 2026–<br>Apr 2026</span></div>
           <div>
-            <h3>FlowGuard: Wearable focus-support device</h3>
-            <p>Many focus apps require students to unlock the very device they are trying to avoid. FlowGuard explored whether feedback delivered through a wearable could help students manage phone distractions without introducing another screen-based interaction.</p>
+            <h3>FlowGuard: Wearable Focus-Support Device</h3>
+            <p>Most focus apps require students to unlock the very device they are trying to avoid from distraction. By designing FlowGuard, a wrist-worn prototype, I explored how to present feedback to phone distractions without the use of the phone screen itself.</p>
             <div class="media-placeholder">Prototype photo / feedback design comparison</div>
-            <p class="meta">User research · Iterative design · Affective computing</p>
+            <dl class="project-details">
+              <dt>Methods</dt>
+              <dd>Wizard-of-Oz · Think-aloud · Affective computing · Heuristic Evaluation · Iterative design · Affective computing · User Persona</dd>
+              <dt>Technologies</dt>
+              <dd>micro:bit</dd>
+            </dl>
             <!-- TODO: Add actual wristband image, the three initial concepts, a before/after comparison of count and icon feedback, and a short demo. Explain your own role and why the feedback design changed. -->
           </div>
         </article>
         <article class="project" id="lab427">
-          <div class="category">Accessible VR<span class="date">Sep 2024–Mar 2025</span></div>
+          <div class="category">Accessible VR<span class="date">Sep 2024–<br>Mar 2025</span></div>
           <div>
-            <h3>Lab427: NHS virtual laboratory</h3>
-            <p>How could learners take part in a virtual laboratory without dedicated VR hardware? Lab427 explored the transition to a browser-accessible environment while preserving shared interactions and contextual assistance during experiments.</p>
+            <h3>Lab427: UCL IXN Project with National Health Service (NHS)</h3>
+            <p>In collaboration with NHS and UCL School of Pharmacy, we adapted Lab427, a virtual laboratory, so learners could join a shared session remotely via web browser or Meta Quest VR headset. We migrated the software from the Unreal Engine to Unity on Ubiq framework, and added file server, where presenters could upload PDF materials to the lab space, and conversational agent, allowing users to retrieve lab-specific responses in real time.</p>
             <div class="media-placeholder">WebVR screenshot / conversational agent demo</div>
             <p class="meta">Unity · Ubiq · C# · Conversational AI</p>
-            <div class="project-links"><a href="https://students.cs.ucl.ac.uk/2024/group19/">Project website</a><a href="https://students.cs.ucl.ac.uk/2024/group19/docs/implementation/chatbot">Chatbot implementation</a></div>
+            <dl class="project-details">
+              <dt>Methods</dt>
+              <dd>Within-subjects Research</dd>
+              <dt>Technologies</dt>
+              <dd>Unity · Ubiq · C#</dd>
+            </dl>
+            <div class="project-links"><a href="https://students.cs.ucl.ac.uk/2024/group19/">Project Website</a></div>
             <!-- TODO: Add actual screenshots or a short video. Explain your synchronization and agent design decisions; do not repeat CV metrics. -->
           </div>
         </article>
         <article class="project" id="pluto">
-          <div class="category">Inclusive design<!-- TODO: Insert dates when confirmed. --></div>
+          <div class="category">Inclusive design<span class="date">May 2022–<br>Aug 2022</span><!-- TODO: Insert dates when confirmed. --></div>
           <div>
-            <h3>Pluto: Social situation rehearsal app</h3>
-            <p>Pluto was conceived as a way for students with autism to prepare for unfamiliar public situations through short videos and quizzes, with room to learn at their own pace.</p>
-            <div class="media-placeholder">App screens / learning activity</div>
-            <p class="meta">Inclusive design · iOS prototyping</p>
-            <!-- TODO: Add project dates, personal contribution, actual app screens and evaluation context. Do not publish identifiable student photos or records. -->
+            <h3>Pluto: An Assitive App to Help Students on the Autism Spectrum</h3>
+            <p>I designed Pluto to guide students on the autism spectrum rehearse unfamiliar situations in public environments before encountering them in person. Learners can choose a scenario such as visiting a movie theatre (indoor) or crossing a street (outdoor), watch a short instructional video that demonstrates how to navigate the situation, and complete a short quiz at their own pace.</p>
+            <figure class="project-media">
+              <img src="assets/images/experience/pluto/pluto-draft.jpg" alt="Pluto app tabs (Indoor, Outdoor, My Happy Place)">
+            </figure>
+            <dl class="project-details">
+              <dt>Methods</dt>
+              <dd>Scenario-based learning design</dd>
+              <dt>Technologies</dt>
+              <dd>HTML · CSS</dd>
+            </dl>
           </div>
         </article>
       </section>

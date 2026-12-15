@@ -393,3 +393,41 @@ figure.project-media { margin: 14px 0; }
   .media-placeholder { aspect-ratio: 16 / 9; }
   .group { padding: 22px 0; }
 }
+
+/* About page portrait */
+#about .portrait {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+#about .profile-photo {
+  transform: scale(1.35);
+  transform-origin: 12% 95%;
+}
+@media (min-width: 601px) {
+  #about .hero-layout { row-gap: 0; }
+  #about .hero-copy { display: contents; }
+  #about .hero-copy > * { grid-column: 1; }
+  #about .portrait {
+    grid-column: 2;
+    grid-row: 3 / span 3;
+    margin-top: .45em;
+  }
+}
+
+.project-details {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 3px 14px;
+  margin: 14px 0;
+  font-size: 0.9rem;
+}
+
+.project-details dt {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.project-details dd {
+  margin: 0;
+}
