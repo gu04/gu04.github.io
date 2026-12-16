@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal | Jiyu Kim</title>
+  <link rel="icon" href="assets/images/home/website_photo.png">
+  <meta name="description" content="Food I cook, restaurants I love and places I have been, by Jiyu Kim.">
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+  <link rel="stylesheet" href="style.css?v=9">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="assets/images/home/website_photo.png" alt="" width="28" height="28">
+        Jiyu Kim
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">about</a>
+        <a href="research.html">projects</a>
+        <a href="experience.html">experience</a>
+        <a href="service.html">community</a>
+        <a href="personal.html" aria-current="page">personal</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="page-content">
+      <h1>personal</h1>
+      <div class="braille" data-text="personal" aria-hidden="true"></div>
+      <p class="interests">Outside of research, I love photographing food, whether it’s something I’ve cooked myself or a new restaurant I’ve discovered, and exploring a new city or town on my own. Open a drawer, or the pinboard, to have a look.</p>
+
+      <!-- The kitchen: each drawer and the pinboard is a button that opens a gallery below -->
+      <div class="kitchen" id="kitchen">
+        <img class="kitchen-art" src="assets/images/personal/personal.png" alt="" width="1536" height="1024">
+        <!-- the pinned map lifts off the board when "Places I've been" opens -->
+        <div class="pinned-map" aria-hidden="true"><span class="cork"></span><img src="assets/images/personal/board-map.png" alt="" width="353" height="246"></div>
+        <button class="hotspot board" type="button" data-open="places" aria-expanded="false" aria-controls="panel">
+          <span class="tag">Places I’ve been</span>
+        </button>
+        <div class="drawer" data-drawer="kitchen">
+          <div class="cavity" aria-hidden="true"></div>
+          <button class="front" type="button" data-open="kitchen" aria-expanded="false" aria-controls="panel" aria-label="From my kitchen"></button>
+          <span class="tag drawer-tag" data-for="kitchen" aria-hidden="true">From my kitchen</span>
+        </div>
+        <div class="drawer" data-drawer="outside">
+          <div class="cavity" aria-hidden="true"></div>
+          <button class="front" type="button" data-open="outside" aria-expanded="false" aria-controls="panel" aria-label="Outside my kitchen"></button>
+          <span class="tag drawer-tag" data-for="outside" aria-hidden="true">Outside my kitchen</span>
+        </div>
+        <!-- the towel hangs over the left drawer: its own layer, so it stays put when the drawer opens -->
+        <img class="towel" src="assets/images/personal/towel.png" alt="" width="172" height="146">
+      </div>
+
+      <section class="panel" id="panel" aria-live="polite" tabindex="-1">
+        <p class="panel-hint">Pick a drawer to open it.</p>
+      </section>
+    </div>
+  </main>
+  <footer>© 2026 Jiyu Kim · Last updated December 2026</footer>
+  <script src="braille.js"></script>
+  <script src="personal.js"></script>
+</body>
+</html>

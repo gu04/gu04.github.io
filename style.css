@@ -617,3 +617,141 @@ mark.hl {
   #about .portrait { width: 170px; }
 }
 .page-content > .interests { font-size: 1.15rem; line-height: 1.6; margin-bottom: 30px; }
+
+/* About: contact line and links use the full width, so the email stays on one line */
+@media (min-width: 601px) {
+  #about .contact-line, #about .links { grid-column: 1 / -1; }
+}
+
+/* ---------- Personal page: kitchen with opening drawers ---------- */
+.kitchen {
+  position: relative;
+  max-width: 760px;
+  margin: 48px auto 56px;
+  aspect-ratio: 1536 / 1024;
+}
+.kitchen-art { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.kitchen button { font: inherit; color: inherit; cursor: pointer; }
+.kitchen button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.tag {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  background: var(--paper);
+  border: 1px solid #d9c7b2;
+  box-shadow: 0 2px 4px rgba(62,39,35,.15);
+  font-size: clamp(.68rem, 1.6vw, .82rem);
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+/* the pinboard */
+.hotspot.board {
+  position: absolute;
+  left: 44.3%; top: 7.1%; width: 52%; height: 45.6%;
+  background: none; border: 0; border-radius: 12px; padding: 0;
+  display: flex; align-items: flex-start; justify-content: center;
+}
+.hotspot.board { z-index: 3; }
+.hotspot.board .tag { transform: translateY(-140%); }
+.hotspot.board[aria-expanded="true"] .tag { background: var(--blush); }
+/* the map pinned to the board: lifts off when "Places I've been" opens */
+.pinned-map { position: absolute; left: 48.76%; top: 18.36%; width: 22.98%; height: 24.02%; pointer-events: none; }
+.pinned-map img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  transform-origin: 50% 8%;
+  transition: transform .5s cubic-bezier(.2,.8,.2,1), filter .5s ease;
+}
+.pinned-map .cork {
+  position: absolute; inset: 3% 2%;
+  background: #b26532; border-radius: 3px;
+  box-shadow: inset 0 0 8px rgba(60,25,8,.45);
+  opacity: 0; transition: opacity .2s ease;
+}
+.hotspot.board:hover ~ .pinned-map img, .pinned-map:has(+ .hotspot.board:hover) img { transform: rotate(-1deg); }
+.kitchen.map-out .pinned-map .cork { opacity: 1; }
+.kitchen.map-out .pinned-map img {
+  transform: translateY(-6%) rotate(-4deg) scale(1.1);
+  filter: drop-shadow(0 14px 12px rgba(40,18,6,.45));
+}
+/* drawers: the front is cut from the same illustration with background-position */
+.drawer { position: absolute; top: 72.27%; height: 18.85%; }
+.drawer[data-drawer="kitchen"] { left: 16.08%; width: 30.79%; }
+.drawer[data-drawer="outside"] { left: 49.28%; width: 27.93%; }
+.cavity {
+  position: absolute; inset: 0;
+  border-radius: 4px;
+  background: linear-gradient(#2a170f, #4a2c1d 55%, #5b3726);
+  box-shadow: inset 0 6px 10px rgba(0,0,0,.45);
+}
+.front {
+  position: absolute; inset: 0;
+  border: 0; padding: 0; border-radius: 4px;
+  background: center / 100% 100% no-repeat;
+  display: block;
+  transition: transform .45s cubic-bezier(.2,.8,.2,1), box-shadow .45s ease;
+}
+.drawer[data-drawer="kitchen"] .front { background-image: url("assets/images/personal/drawer-kitchen.png"); }
+.drawer[data-drawer="outside"] .front { background-image: url("assets/images/personal/drawer-outside.png"); }
+/* drawer captions sit under the cabinet and stay put while the drawer opens */
+.drawer-tag { position: absolute; left: 50%; top: 142%; transform: translateX(-50%); cursor: pointer; }
+.towel {
+  position: absolute; left: 18.75%; top: 62.11%; width: 11.2%; height: auto;
+  z-index: 2; pointer-events: none;
+  filter: drop-shadow(0 5px 4px rgba(62,39,35,.22));
+}
+.front:hover { transform: translateY(3%); }
+.drawer.open .front { transform: translateY(16%) scale(1.04); box-shadow: 0 18px 24px -12px rgba(62,39,35,.55); }
+.drawer.open .tag { background: var(--blush); }
+
+/* the gallery that opens below */
+.panel { min-height: 120px; padding-top: 20px; outline: none; }
+.panel-hint { color: var(--muted); text-align: center; }
+.panel h2 { font-size: 1.6rem; letter-spacing: -.03em; margin-bottom: 4px; }
+.panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+.panel-head p { margin: 0; color: var(--muted); font-size: .95rem; }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 26px; list-style: none; margin: 0; padding: 0; }
+.polaroid {
+  background: var(--paper); border: 1px solid var(--line);
+  padding: 10px 10px 12px; margin: 0;
+  box-shadow: 0 10px 22px -16px rgba(62,39,35,.45);
+}
+.gallery .card:nth-child(3n+1) .polaroid { transform: rotate(-1.2deg); }
+.gallery .card:nth-child(3n+2) .polaroid { transform: rotate(.8deg); }
+.gallery .card:nth-child(3n) .polaroid { transform: rotate(-.5deg); }
+.polaroid .photo { aspect-ratio: 1 / 1; background: var(--soft); display: grid; place-items: center; color: var(--muted); font-size: .8rem; overflow: hidden; }
+.polaroid .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.polaroid figcaption { margin-top: 8px; font-weight: 700; font-size: .95rem; }
+.polaroid .sub { display: block; font-weight: 400; color: var(--muted); font-size: .85rem; }
+.rank { color: var(--accent); font-weight: 700; margin-right: 6px; }
+.score { display: flex; align-items: center; gap: 10px; margin-top: 6px; font-size: .85rem; }
+.score .dots { display: flex; gap: 3px; }
+.score .dots i { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--accent); }
+.score .dots i.full { background: var(--accent); }
+.score .dots i.half { background: linear-gradient(90deg, var(--accent) 50%, transparent 50%); }
+.score b { font-size: 1rem; }
+/* Top 5 list in "Outside my kitchen" */
+.top5 { list-style: none; margin: 0 0 34px; padding: 0; border-top: 1px solid var(--line); animation: fade-in .5s ease both; }
+.top5 li {
+  display: grid; grid-template-columns: 2.2em minmax(0, 1fr) auto; column-gap: 14px; align-items: baseline;
+  padding: 12px 0; border-bottom: 1px solid var(--line);
+}
+.top5 .n { color: var(--accent); font-weight: 700; font-size: 1.4rem; letter-spacing: -.03em; }
+.top5 .name { font-weight: 700; }
+.top5 .where { display: block; color: var(--muted); font-size: .88rem; }
+.top5 .pts { font-weight: 700; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.top5 .pts small { color: var(--muted); font-weight: 400; font-size: .8rem; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(8px); } }
+.map { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
+.map svg { display: block; width: 100%; height: auto; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 16px 0 0; padding: 0; }
+.chips li { padding: 3px 14px; border-radius: 999px; background: var(--blush); font-weight: 700; font-size: .88rem; }
+.count b { color: var(--accent); font-size: 1.6rem; letter-spacing: -.03em; }
+@media (max-width: 600px) {
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .front, .pinned-map img, .pinned-map .cork { transition: none; }
+  .top5 { animation: none; }
+}
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
