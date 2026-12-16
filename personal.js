@@ -2,33 +2,32 @@
 // ---- Edit your content here ----------------------------------------------
 // Put photos in assets/images/personal/ and set "src" to their path.
 const KITCHEN = [
-  { src: '', title: 'Dish name', note: 'What it is' },
-  { src: '', title: 'Dish name', note: 'What it is' },
-  { src: '', title: 'Dish name', note: 'What it is' },
-  { src: '', title: 'Dish name', note: 'What it is' },
-  { src: '', title: 'Dish name', note: 'What it is' },
-  { src: '', title: 'Dish name', note: 'What it is' }
+  { src: "assets/images/personal/kitchen/bossam.jpg", title: 'Bossam', note: '(보쌈)' },
+  { src: "assets/images/personal/kitchen/napolitan-pasta.jpg", title: 'Napolitan Pasta', note: '(ナポリタン)' },
+  { src: "assets/images/personal/kitchen/shanghainese-rice-cakes.jpg", title: 'Shanghainese Rice Cakes', note: '(上海炒年糕)' },
+  { src: "assets/images/personal/kitchen/coca-cola-chicken.jpg", title: 'Coca Cola Chicken Wings', note: '' },
+  { src: "assets/images/personal/kitchen/army-stew.jpg", title: 'Army Stew', note: '(부대찌개)' },
+  { src: "assets/images/personal/kitchen/bacalao-con-aioli-de-miel.jpg", title: 'Bacalao con Aioli de Miel', note: '' }
 ];
-const INSTAGRAM = { handle: 'your_handle', url: 'https://www.instagram.com/' };
 // Your top 5 in the world, best first. score is out of 10 and shows one decimal (10.0, 9.5, 8.2).
 const TOP5 = [
-  { name: 'Restaurant name', city: 'City', country: 'Country', score: 10 },
-  { name: 'Restaurant name', city: 'City', country: 'Country', score: 9.5 },
-  { name: 'Restaurant name', city: 'City', country: 'Country', score: 9.1 },
-  { name: 'Restaurant name', city: 'City', country: 'Country', score: 8.7 },
-  { name: 'Restaurant name', city: 'City', country: 'Country', score: 8.2 }
+  { name: "Pork's", city: 'Prague', country: 'Czech Republic', score: 10 },
+  { name: "Scott's", city: 'London', country: 'United Kingdom', score: 9.2 },
+  { name: "Homeslice Neal's Yard", city: 'London', country: 'United Kingdom', score: 9.0 },
+  { name: "Can Plaça", city: 'Barcelona', country: 'Spain', score: 8.9 },
+  { name: "Legado", city: 'London', country: 'United Kingdom', score: 8.7 },
 ];
 // Photos from restaurants for the "Outside my kitchen" gallery (the ranking board comes first).
 const OUTSIDE = [
-  { src: '', title: 'Dish name', note: 'Restaurant, City' },
-  { src: '', title: 'Dish name', note: 'Restaurant, City' },
-  { src: '', title: 'Dish name', note: 'Restaurant, City' },
-  { src: '', title: 'Dish name', note: 'Restaurant, City' },
-  { src: '', title: 'Dish name', note: 'Restaurant, City' }
+  { src: "assets/images/personal/restaurant/porks.jpg", title: 'Vepřové Koleno & Beer Ice Cream (a MUST!!!)', note: "Pork's, Prague" },
+  { src: "assets/images/personal/restaurant/scotts.jpg", title: 'Fish & Chips', note: "Scott's, London" },
+  { src: "assets/images/personal/restaurant/neals.jpg", title: "Mushroom Truffle Pizza (it's huge)", note: "Homeslice Neal's Yard, London" },
+  { src: "assets/images/personal/restaurant/can-placa.jpg", title: 'Seafood Paella', note: 'Can Plaça, Barcelona' },
+  { src: "assets/images/personal/restaurant/legado.jpg", title: 'Monkfish Tempura, Iberian Pork Ribs, Arroz Campero, Suckling Pig Ears', note: 'Legado, London' }
 ];
 // Countries you've been to, in English. Common short forms work too (UK, USA, UAE, Korea...).
 // If a name doesn't show up on the map, open the browser console: it lists the names it didn't recognise.
-const VISITED = ['South Korea', 'United Kingdom'];
+const VISITED = ['South Korea', 'United Kingdom', 'Japan', 'United States of America', 'Spain', 'Italy', 'France', 'Singapore', 'Vatican', 'Czechia', 'Austria', 'Finland', 'Greece'];
 // ---------------------------------------------------------------------------
 
 // Map data (world-atlas, Natural Earth 1:50m): one dot per land cell, plus a centre point for every country.
@@ -47,8 +46,7 @@ const WORLD = {"names":["Afghanistan","Albania","Algeria","American Samoa","Ando
 
   const views = {
     kitchen: () => `
-      <div class="panel-head"><h2>From my kitchen</h2>
-        <p><a href="${esc(INSTAGRAM.url)}">More on Instagram @${esc(INSTAGRAM.handle)}</a></p></div>
+      <div class="panel-head"><h2>From my kitchen</h2></div>
       <ul class="gallery">${KITCHEN.map((d) => `
         <li class="card"><figure class="polaroid">
           <div class="photo">${photo(d.src, d.title)}</div>
