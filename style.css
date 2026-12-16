@@ -333,6 +333,7 @@ footer {
 nav a[aria-current="page"] {
   color: var(--ink);
   font-weight: 700;
+  text-decoration: underline;
 }
 .page-content {
   border-top: 0;
@@ -439,12 +440,12 @@ figure.project-media { margin: 14px 0; }
   position: relative;
   padding: 0;
   overflow: hidden;
-  border-radius: 8px;
+  border-radius: 6px;
   background: var(--soft);
 }
 #about .profile-photo {
   aspect-ratio: 4 / 5;
-  transform: scale(1.6);
+  transform: scale(1.5);
   transform-origin: 21% 82%;
 }
 @media (min-width: 601px) {
@@ -600,7 +601,7 @@ figure.project-media { margin: 14px 0; }
   font-size: .82rem;
 }
 .badge-award { background: var(--blush); color: var(--ink); font-weight: 700; }
-.badge-status { border: 1px solid #c9b199; color: var(--cocoa); }
+.badge-status { border: 2px solid #c9b199; color: var(--cocoa); }
 
 /* Highlighted words (community intro) */
 mark.hl {
