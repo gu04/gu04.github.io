@@ -7,7 +7,11 @@ const KITCHEN = [
   { src: "assets/images/personal/kitchen/shanghainese-rice-cakes.jpg", title: 'Shanghainese Rice Cakes', note: '(上海炒年糕)' },
   { src: "assets/images/personal/kitchen/coca-cola-chicken.jpg", title: 'Coca Cola Chicken Wings', note: '' },
   { src: "assets/images/personal/kitchen/army-stew.jpg", title: 'Army Stew', note: '(부대찌개)' },
-  { src: "assets/images/personal/kitchen/bacalao-con-aioli-de-miel.jpg", title: 'Bacalao con Aioli de Miel', note: '' }
+  { src: "assets/images/personal/kitchen/bacalao-con-aioli-de-miel.jpg", title: 'Bacalao con Aioli de Miel', note: '' },
+  { src: "assets/images/personal/kitchen/japanese-cream-stew.jpg", title: 'Japanese Cream Stew', note: '(クリームシチュー)' },
+  { src: "assets/images/personal/kitchen/steak-rice-bowl.jpg", title: 'Steak Rice Bowl', note: '' },
+  { src: "assets/images/personal/kitchen/gcova-chicken.jpg", title: 'Gcova Chicken', note: '(지코바 치킨)' },
+  { src: "assets/images/personal/kitchen/tomato-and-egg-stirfry.jpg", title: 'Tomato and Egg Stir-fry', note: '(番茄炒蛋)' }
 ];
 // Your top 5 in the world, best first. score is out of 10 and shows one decimal (10.0, 9.5, 8.2).
 const TOP5 = [
@@ -139,9 +143,9 @@ const WORLD = {"names":["Afghanistan","Albania","Algeria","American Samoa","Ando
     btn.setAttribute('aria-expanded', 'true');
     current = key;
     panel.innerHTML = views[key]();
-    if (!reduce) await new Promise((r) => setTimeout(r, 260));   // let the drawer slide out first
     const cards = panel.querySelectorAll('.card');
     cards.forEach((c) => { c.style.opacity = reduce ? 1 : 0; });
+    if (!reduce) await new Promise((r) => setTimeout(r, 260));   // let the drawer slide out first
     panel.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
     await fly(cards, originFor(key), false);
   }
