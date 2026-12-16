@@ -501,3 +501,26 @@ figure.project-media { margin: 14px 0; }
   width: 100%;
   height: auto;
 }
+
+/* Homepage name that cycles through languages on hover */
+.name-cycle {
+  display: inline-grid;     /* every name sits in the same cell, so nothing jumps around */
+  cursor: default;
+}
+.name-cycle .name {
+  grid-area: 1 / 1;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity .45s ease, transform .45s ease;
+}
+.name-cycle .name.is-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+.name-cycle .name:lang(ja),
+.name-cycle .name:lang(zh-Hant) {
+  letter-spacing: 0;        /* the tight spacing of the English name squeezes CJK characters */
+}
+@media (prefers-reduced-motion: reduce) {
+  .name-cycle .name { transition: none; transform: none; }
+}

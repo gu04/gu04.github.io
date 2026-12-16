@@ -29,7 +29,12 @@
     <div class="hero" id="about">
       <div class="hero-layout">
         <div class="hero-copy">
-          <h1>Jiyu Kim</h1>
+          <h1 class="name-cycle" aria-label="Jiyu Kim">
+            <span class="name is-active" lang="en" aria-hidden="true">Jiyu Kim</span>
+            <span class="name" lang="ko" aria-hidden="true">김지유</span>
+            <span class="name" lang="ja" aria-hidden="true">キムジユ</span>
+            <span class="name" lang="ko" aria-hidden="true">金智瑜</span>
+          </h1>
           <p class="tagline">Human-Computer Interaction &amp; Human-AI Interaction</p>
           <div class="intro">
             <p>Hi, I’m Jiyu! I recently graduated from University College London (UCL) with a BSc in Computer Science. Previously, I was fortunate to work with Yvonne Rogers at the UCL Interaction Centre to study the effects of AI disclosure presentation on users’ willingness to share synthetic short-form content on social media.</p>
@@ -53,5 +58,40 @@
     </div>
   </main>
   <footer>© 2026 Jiyu Kim · Last updated December 2026</footer>
+  <script>
+    // Hover (or tap) the name to cycle through its versions; leave to go back to "Jiyu Kim".
+    (function () {
+      const title = document.querySelector('.name-cycle');
+      if (!title) return;
+      const names = title.querySelectorAll('.name');
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let index = 0;
+      let timer = null;
+
+      function show(i) {
+        names[index].classList.remove('is-active');
+        index = i;
+        names[index].classList.add('is-active');
+      }
+      function start() {
+        if (timer) return;
+        show((index + 1) % names.length);
+        if (!reduceMotion) {
+          timer = setInterval(() => show((index + 1) % names.length), 900);
+        }
+      }
+      function stop() {
+        clearInterval(timer);
+        timer = null;
+      }
+
+      title.addEventListener('mouseenter', start);
+      title.addEventListener('mouseleave', stop);
+      // Phones have no hover: each tap shows the next name.
+      title.addEventListener('click', () => {
+        if (!window.matchMedia('(hover: hover)').matches) show((index + 1) % names.length);
+      });
+    })();
+  </script>
 </body>
 </html>
