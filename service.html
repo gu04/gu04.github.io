@@ -7,14 +7,14 @@
   <link rel="icon" href="assets/images/home/website_photo.png">
   <meta name="description" content="Education, volunteering and community activities by Jiyu Kim.">
   <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="nav-inner">
       <a class="brand" href="index.html">
-        <img class="brand-logo" src="assets/images/home/website_photo.png" alt="Profile Avatar">
+        <img class="brand-logo" src="assets/images/home/website_photo.png" alt="" width="28" height="28">
         Jiyu Kim
       </a>
       <nav aria-label="Main navigation">
@@ -28,7 +28,8 @@
   <main id="main">
     <div class="page-content">
       <h1>service &amp; leadership</h1>
-      <p class="interests">I value connecting with people across various <b>cultural</b>, <b>educational</b>, and <b>linguistic</b> backgrounds through <u>teaching</u> and <u>giving back</u> to the community.</p>
+      <div class="braille" data-text="service leadership" aria-hidden="true"></div>
+      <p class="interests">I value connecting with people across various <mark class="hl">cultural</mark>, <mark class="hl">educational</mark>, and <mark class="hl">linguistic</mark> backgrounds through teaching and giving back to the community.</p>
       <article class="service-entry">
         <h2>UCL Korean Culture Society</h2>
         <p class="meta">President &amp; Marketing Officer · Nov 2023 – Jun 2026</p>
@@ -39,7 +40,7 @@
       <article class="service-entry">
         <h2>TASSEL Cambodia</h2>
         <p class="meta">Volunteer English Tutor · Nov 2021 – May 2023</p>
-        <p>For approximately 2 years, I held a weekly English class for more than 30 students across Rattinak and Roka villages in Cambodia. Due to the Covid-19 panedemic, the lessons were conducted and planned with the local teachers remotely over VSee. I proactively planned class materials and activities around the alphabet, reading simple words, and using quick O/X vocabulary quizzes to engage with students from the other side of the screen.</p>
+        <p>For approximately 2 years, I held a weekly English class for more than 30 students across Rattinak and Roka villages in Cambodia. Due to the Covid-19 pandemic, the lessons were conducted and planned with the local teachers remotely over VSee. I proactively planned class materials and activities around the alphabet, reading simple words, and using quick O/X vocabulary quizzes to engage with students from the other side of the screen.</p>
         <p>I also took part in a TASSEL Walkathon to raise funds for medical aid to Cambodian villagers, local Khmer teachers, and families affected by Covid-19. Together, 37 of us covered approximately 203km and raised ¥196,815.</p>
         <!-- TODO: Describe one teaching activity or a learning challenge you adapted to. Use approved photos or anonymised teaching materials only. -->
       </article>
@@ -51,5 +52,6 @@
     </div>
   </main>
   <footer>© 2026 Jiyu Kim · Last updated December 2026</footer>
+  <script src="braille.js"></script>
 </body>
 </html>

@@ -7,14 +7,14 @@
   <link rel="icon" href="assets/images/home/website_photo.png">
   <meta name="description" content="Jiyu Kim — Computer Science graduate interested in inclusive and adaptive human-AI interaction.">
   <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="nav-inner">
       <a class="brand" href="index.html">
-        <img class="brand-logo" src="assets/images/home/website_photo.png" alt="Profile Avatar">
+        <img class="brand-logo" src="assets/images/home/website_photo.png" alt="" width="28" height="28">
         Jiyu Kim
       </a>
       <nav aria-label="Main navigation">
@@ -35,6 +35,7 @@
             <span class="name" lang="ja" aria-hidden="true">キムジユ</span>
             <span class="name" lang="ko" aria-hidden="true">金智瑜</span>
           </h1>
+          <div class="braille" data-text="Jiyu Kim" aria-hidden="true"></div>
           <p class="tagline">Human-Computer Interaction &amp; Human-AI Interaction</p>
           <div class="intro">
             <p>Hi, I’m Jiyu! I recently graduated from University College London (UCL) with a BSc in Computer Science. Previously, I was fortunate to work with Yvonne Rogers at the UCL Interaction Centre to study the effects of AI disclosure presentation on users’ willingness to share synthetic short-form content on social media.</p>
@@ -49,12 +50,13 @@
           </div>
         </div>
         <figure class="portrait">
-            <img class="profile-photo" src="assets/images/home/pfp.jpg" alt="Profile Photo">
+            <img class="profile-photo" src="assets/images/home/pfp.jpg" alt="Jiyu in a graduation gown, in front of a marble sculpture">
         </figure>
       </div>
-      <div class="personal-note">
-        <p>Outside of research, I love photographing food, whether it’s something I’ve cooked myself or a new restaurant I’ve discovered. My idea of a perfect day off is putting on my favourite classical music playlist and spending the whole day exploring a new city or town on my own.</p>
-      </div>
+      <section class="personal-note" aria-labelledby="note-heading">
+        <h2 id="note-heading">Outside of research</h2>
+        <p>I love photographing food, whether it’s something I’ve cooked myself or a new restaurant I’ve discovered. My idea of a perfect day off is putting on my favourite classical music playlist and spending the whole day exploring a new city or town on my own.</p>
+      </section>
     </div>
   </main>
   <footer>© 2026 Jiyu Kim · Last updated December 2026</footer>
@@ -93,5 +95,6 @@
       });
     })();
   </script>
+  <script src="braille.js"></script>
 </body>
 </html>

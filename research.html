@@ -7,14 +7,14 @@
   <link rel="icon" href="assets/images/home/website_photo.png">
   <meta name="description" content="Selected research and human-computer interaction projects by Jiyu Kim.">
   <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header>
     <div class="nav-inner">
       <a class="brand" href="index.html">
-        <img class="brand-logo" src="assets/images/home/website_photo.png" alt="Profile Avatar">
+        <img class="brand-logo" src="assets/images/home/website_photo.png" alt="" width="28" height="28">
         Jiyu Kim
       </a>
       <nav aria-label="Main navigation">
@@ -28,6 +28,7 @@
   <main id="main">
     <div class="page-content">
       <h1>projects</h1>
+      <div class="braille" data-text="projects" aria-hidden="true"></div>
       <section class="group" aria-labelledby="research-heading" id="research">
         <h2 id="research-heading">research</h2>
         <article class="project" id="dissertation">
@@ -35,11 +36,13 @@
           <div>
             <h3>AI Label Formats and Visual Salience in Synthetic Content on Social Media</h3>
             <p class="meta">UCL Interaction Centre · Supervisor: Prof. Yvonne Rogers</p>
-            <p><i>Do ways in which AI labels are presented on social media content affect people' sharing intentions?</i> For my undergraduate research thesis, I fine-tuned a ResNet-18 that predicts AI-generated likelihood of an input video. With the elicited AI-generated likelihood percentage values from the classifier, I designed short-form video interfaces containing percentage-based AI disclosures and compared binary labels, commonly found on social media with percentage-based labels (N=52). The research examines how label format and its complementary visually-salient elements shape viewers' willingness to share misinformation online.</p>
-            <p class="award">🏆 Best BSc Computer Science Final Year Project Award · UCL</p>
-            <p class="meta">Manuscript submitted for publication</p>
+            <div class="badges">
+              <span class="badge badge-award"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"></circle><path d="M8.5 14L7 22l5-3 5 3-1.5-8"></path></svg>Best BSc Computer Science Final Year Project Award · UCL</span>
+              <span class="badge badge-status">Manuscript submitted for publication</span>
+            </div>
+            <p><i>Do ways in which AI labels are presented on social media content affect people's sharing intentions?</i> For my undergraduate research thesis, I fine-tuned a ResNet-18 that predicts AI-generated likelihood of an input video. With the elicited AI-generated likelihood percentage values from the classifier, I designed short-form video interfaces containing percentage-based AI disclosures and compared binary labels, commonly found on social media with percentage-based labels (N=52). The research examines how label format and its complementary visually-salient elements shape viewers' willingness to share misinformation online.</p>
             <figure class="project-media">
-              <img src="assets/images/experience/thesis/thesis.png">
+              <img src="assets/images/experience/thesis/thesis.png" alt="Two phone screens of the same short-form video: one with a plain AI label, one saying it is 99.3% likely to be AI-generated">
             </figure>
             <dl class="project-details">
               <dt>Study design</dt>
@@ -61,11 +64,11 @@
             <h3>FlowGuard: Wearable Focus-Support Device</h3>
             <p>Most focus apps require students to unlock the very device they are trying to avoid from distraction. By designing FlowGuard, a wrist-worn prototype, I explored how to present feedback to phone distractions without the use of the phone screen itself.</p>
             <figure class="project-media">
-              <img src="assets/images/experience/flowguard/flowguard.png">
+              <img src="assets/images/experience/flowguard/flowguard.png" alt="FlowGuard prototype: a micro:bit worn on the wrist while typing, with a sketch labelling its accelerometer, LED panel, vibration motor and battery">
             </figure>
             <dl class="project-details">
               <dt>Methods</dt>
-              <dd>Wizard-of-Oz · Think-aloud · Affective computing · Heuristic Evaluation · Iterative design · Affective computing · User Persona</dd>
+              <dd>Wizard-of-Oz · Think-aloud · Affective computing · Heuristic Evaluation · Iterative design · User Persona</dd>
               <dt>Technologies</dt>
               <dd>micro:bit</dd>
             </dl>
@@ -77,7 +80,7 @@
             <h3>Lab427: UCL IXN Project with National Health Service (NHS)</h3>
             <p>In collaboration with NHS and UCL School of Pharmacy, we adapted Lab427, a virtual laboratory, so learners could join a shared session remotely via web browser or Meta Quest VR headset. We migrated the software from the Unreal Engine to Unity on Ubiq framework, and added file server, where presenters could upload PDF materials to the lab space, and conversational agent, allowing users to retrieve lab-specific responses in real time.</p>
             <figure class="project-media">
-              <img src="assets/images/experience/lab427/lab427.png">
+              <img src="assets/images/experience/lab427/lab427.png" alt="Avatars gathered around a large display inside the Lab427 virtual laboratory">
             </figure>
             <dl class="project-details">
               <dt>Methods</dt>
@@ -91,7 +94,7 @@
         <article class="project" id="pluto">
           <div class="category">Inclusive design<span class="date">May 2022–<br>Aug 2022</span><!-- TODO: Insert dates when confirmed. --></div>
           <div>
-            <h3>Pluto: An Assitive App to Help Students on the Autism Spectrum</h3>
+            <h3>Pluto: An Assistive App to Help Students on the Autism Spectrum</h3>
             <p>I designed Pluto to guide students on the autism spectrum rehearse unfamiliar situations in public environments before encountering them in person. Learners can choose a scenario such as visiting a movie theatre (indoor) or crossing a street (outdoor), watch a short instructional video that demonstrates how to navigate the situation, and complete a short quiz at their own pace.</p>
             <figure class="project-media">
               <img src="assets/images/experience/pluto/pluto-draft.jpg" alt="Pluto app tabs (Indoor, Outdoor, My Happy Place)">
@@ -108,5 +111,6 @@
     </div>
   </main>
   <footer>© 2026 Jiyu Kim · Last updated December 2026</footer>
+  <script src="braille.js"></script>
 </body>
 </html>
